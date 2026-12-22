@@ -1,6 +1,6 @@
 # Furious Mocan
 
-Arena shooter 3D în browser: 50 de niveluri, 20 de arme, 10 boși. Three.js, grafică și sunete generate prin cod.
+Arena shooter 3D în browser: 50 de niveluri, 20 de arme, 10 boși și codul muscle_max. Three.js, grafică și sunete generate prin cod.
 
 - Joacă: https://filipady.github.io/furious-mocan/
 - Prezentare: https://filipadrian.ro/jocuri/furious-mocan/
