@@ -1,0 +1,28 @@
+{
+  "id": "./index.html",
+  "name": "Furious Mocan",
+  "short_name": "Mocan",
+  "description": "Arena shooter 3D cu hoarde de creaturi fantastice: 50 de niveluri, 5 zone, 20 de arme și 10 boși. Funcționează offline.",
+  "lang": "ro",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "theme_color": "#17161c",
+  "background_color": "#17161c",
+  "categories": ["games", "action"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/icoana.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "./capturi/1-hoarda-in-jungla.jpg", "sizes": "1920x1080", "type": "image/jpeg", "form_factor": "wide", "label": "Hoarda din Jungla piramidei" },
+    { "src": "./capturi/7-zmeul-zmeilor.jpg", "sizes": "1920x1080", "type": "image/jpeg", "form_factor": "wide", "label": "Lupta cu Zmeul Zmeilor" }
+  ]
+}
