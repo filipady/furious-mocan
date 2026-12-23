@@ -1,5 +1,5 @@
 /* Furious Mocan: la fiecare actualizare a jocului schimbă VERSIUNE, ca telefoanele să ia fișierele proaspete. */
-const VERSIUNE = '4.0.0';
+const VERSIUNE = '4.2.0';
 const CACHE = 'furious-mocan-' + VERSIUNE;
 const CDN_THREE = 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 const ESENTIALE = ['./index.html', './modele.bin', './manifest.webmanifest'];
