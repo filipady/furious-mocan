@@ -2,7 +2,7 @@
   "id": "./index.html",
   "name": "Furious Mocan",
   "short_name": "Mocan",
-  "description": "Arena shooter 3D cu hoarde de creaturi fantastice: 50 de niveluri, 5 zone, 20 de arme și 10 boși. Funcționează offline.",
+  "description": "Arena shooter 3D cu hoarde de creaturi fantastice: 70 de niveluri, 350 de arene, 30 de arme și 14 boși. Funcționează offline.",
   "lang": "ro",
   "dir": "ltr",
   "start_url": "./index.html",
@@ -23,6 +23,6 @@
   ],
   "screenshots": [
     { "src": "./capturi/1-hoarda-in-jungla.jpg", "sizes": "1920x1080", "type": "image/jpeg", "form_factor": "wide", "label": "Hoarda din Jungla piramidei" },
-    { "src": "./capturi/7-zmeul-zmeilor.jpg", "sizes": "1920x1080", "type": "image/jpeg", "form_factor": "wide", "label": "Lupta cu Zmeul Zmeilor" }
+    { "src": "./capturi/14-iadul.jpg", "sizes": "1920x1080", "type": "image/jpeg", "form_factor": "wide", "label": "Lupta cu Scaraoțchi, în Iad" }
   ]
 }
